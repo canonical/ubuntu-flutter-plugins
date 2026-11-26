@@ -81,8 +81,9 @@ void main() {
     }
   });
 
-  testWidgets('Ubuntu-first delegates preserve native translations',
-      (tester) async {
+  testWidgets('Ubuntu-first delegates preserve native translations', (
+    tester,
+  ) async {
     final labelsByLanguage = <String, List<String>>{};
     for (final locale in UbuntuLocalizations.supportedLocales) {
       await tester.pumpWidget(
@@ -106,12 +107,15 @@ void main() {
       await tester.pumpAndSettle();
       expect(tester.takeException(), isNull, reason: 'locale: $locale');
       final labels = tester.widget<Text>(find.byKey(const Key('labels'))).data!;
-      labelsByLanguage[locale.languageCode] =
-          labels.split('|').take(2).toList();
+      labelsByLanguage[locale.languageCode] = labels
+          .split('|')
+          .take(2)
+          .toList();
     }
     expect(labelsByLanguage['cy'], ['Canslo', 'Canslo']);
     expect(labelsByLanguage['bo'], ['ཕྱིར་འཐེན།', 'ཕྱིར་འཐེན།']);
-    // Keep the existing missing-locale fallback policy unchanged.
+    expect(labelsByLanguage['ga'], ['Cealaigh', 'Cealaigh']);
+    expect(labelsByLanguage['ug'], ['بىكار قىلىش', 'بىكار قىلىش']);
     expect(labelsByLanguage['eo'], ['Avbryt', 'Avbryt']);
   });
 }

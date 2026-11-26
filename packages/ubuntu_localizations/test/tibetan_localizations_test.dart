@@ -1,15 +1,15 @@
-import 'package:flutter/cupertino.dart';
-import 'package:flutter/material.dart';
-import 'package:flutter_localizations/flutter_localizations.dart';
+import 'package:cupertino_ui/cupertino_ui.dart' as cupertino;
 import 'package:flutter_test/flutter_test.dart';
 import 'package:intl/intl.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:ubuntu_localizations/ubuntu_localizations.dart';
 
 void main() {
   // Keep this in its own file: global delegates cache date formatters, so loading
   // other locales first can hide missing date data on application startup.
-  testWidgets('Tibetan startup loads translated strings and dates',
-      (tester) async {
+  testWidgets('Tibetan startup loads translated strings and dates', (
+    tester,
+  ) async {
     final previousLocale = Intl.defaultLocale;
     addTearDown(() => Intl.defaultLocale = previousLocale);
     Intl.defaultLocale = 'bo';
@@ -25,7 +25,7 @@ void main() {
         home: Builder(
           builder: (context) {
             final material = MaterialLocalizations.of(context);
-            final apple = CupertinoLocalizations.of(context);
+            final apple = cupertino.CupertinoLocalizations.of(context);
             final date = DateTime(2026, 1, 15);
             return Column(
               children: [
