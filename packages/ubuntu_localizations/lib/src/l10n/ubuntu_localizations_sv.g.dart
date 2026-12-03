@@ -10,7 +10,7 @@ class UbuntuLocalizationsSv extends UbuntuLocalizations {
   UbuntuLocalizationsSv([String locale = 'sv']) : super(locale);
 
   @override
-  String get countryCode => 'SV';
+  String get countryCode => 'SE';
 
   @override
   String get languageName => 'Svenska';
