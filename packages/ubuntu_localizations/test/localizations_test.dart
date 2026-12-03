@@ -16,6 +16,19 @@ void main() {
     );
   });
 
+  testWidgets('preserves explicit Swedish country codes', (tester) async {
+    for (final countryCode in ['FI', 'AX']) {
+      final languages = await loadLocalizedLanguages([
+        Locale('sv', countryCode),
+      ]);
+
+      expect(
+        languages,
+        contains(LocalizedLanguage('Svenska', Locale('sv', countryCode))),
+      );
+    }
+  });
+
   testWidgets('material supports all ubuntu localizations', (tester) async {
     final delegates = [
       GlobalMaterialLocalizations.delegate,
