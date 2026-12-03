@@ -256,7 +256,7 @@ class UbuntuLocalizationsEs extends UbuntuLocalizations {
   String get quitLabel => 'Salir';
 
   @override
-  String get recordLabel => 'Registro';
+  String get recordLabel => 'Grabar';
 
   @override
   String get redoLabel => 'Rehacer';
