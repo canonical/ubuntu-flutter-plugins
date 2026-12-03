@@ -16,22 +16,22 @@ class UbuntuLocalizationsMk extends UbuntuLocalizations {
   String get languageName => 'Македонски';
 
   @override
-  String get backAction => 'Go back';
+  String get backAction => 'Назад';
 
   @override
-  String get continueAction => 'Continue';
+  String get continueAction => 'Продолжи';
 
   @override
-  String get strongPassword => 'Strong password';
+  String get strongPassword => 'Силна лозинка';
 
   @override
-  String get fairPassword => 'Fair password';
+  String get fairPassword => 'Прифатлива лозинка';
 
   @override
-  String get goodPassword => 'Good password';
+  String get goodPassword => 'Добра лозинка';
 
   @override
-  String get weakPassword => 'Weak password';
+  String get weakPassword => 'Слаба лозинка';
 
   @override
   String get altKey => 'Alt';
@@ -46,313 +46,313 @@ class UbuntuLocalizationsMk extends UbuntuLocalizations {
   String get shiftKey => 'Shift';
 
   @override
-  String get aboutLabel => 'About';
+  String get aboutLabel => 'За';
 
   @override
-  String get addLabel => 'Add';
+  String get addLabel => 'Додај';
 
   @override
-  String get allLabel => 'All';
+  String get allLabel => 'Сите';
 
   @override
-  String get applyLabel => 'Apply';
+  String get applyLabel => 'Примени';
 
   @override
-  String get ascendingLabel => 'Ascending';
+  String get ascendingLabel => 'Растечки';
 
   @override
-  String get backLabel => 'Back';
+  String get backLabel => 'Назад';
 
   @override
-  String get boldLabel => 'Bold';
+  String get boldLabel => 'Задебелено';
 
   @override
-  String get bottomLabel => 'Bottom';
+  String get bottomLabel => 'Долу';
 
   @override
-  String get cancelLabel => 'Cancel';
+  String get cancelLabel => 'Откажи';
 
   @override
-  String get centerLabel => 'Center';
+  String get centerLabel => 'Центар';
 
   @override
-  String get clearLabel => 'Clear';
+  String get clearLabel => 'Исчисти';
 
   @override
-  String get closeLabel => 'Close';
+  String get closeLabel => 'Затвори';
 
   @override
-  String get colorLabel => 'Color';
+  String get colorLabel => 'Боја';
 
   @override
-  String get connectLabel => 'Connect';
+  String get connectLabel => 'Поврзи';
 
   @override
-  String get continueLabel => 'Continue';
+  String get continueLabel => 'Продолжи';
 
   @override
-  String get copyLabel => 'Copy';
+  String get copyLabel => 'Копирај';
 
   @override
-  String get createLabel => 'Create';
+  String get createLabel => 'Создај';
 
   @override
-  String get cutLabel => 'Cut';
+  String get cutLabel => 'Исечи';
 
   @override
-  String get decreaseLabel => 'Decrease';
+  String get decreaseLabel => 'Намали';
 
   @override
-  String get deleteLabel => 'Delete';
+  String get deleteLabel => 'Избриши';
 
   @override
-  String get descendingLabel => 'Descending';
+  String get descendingLabel => 'Опаѓачки';
 
   @override
-  String get discardLabel => 'Discard';
+  String get discardLabel => 'Отфрли';
 
   @override
-  String get disconnectLabel => 'Disconnect';
+  String get disconnectLabel => 'Исклучи';
 
   @override
-  String get doneLabel => 'Done';
+  String get doneLabel => 'Готово';
 
   @override
-  String get downloadLabel => 'Download';
+  String get downloadLabel => 'Преземи';
 
   @override
-  String get editLabel => 'Edit';
+  String get editLabel => 'Уреди';
 
   @override
-  String get enterLabel => 'Enter';
+  String get enterLabel => 'Внеси';
 
   @override
-  String get errorLabel => 'Error';
+  String get errorLabel => 'Грешка';
 
   @override
-  String get executeLabel => 'Execute';
+  String get executeLabel => 'Изврши';
 
   @override
-  String get exitLabel => 'Exit';
+  String get exitLabel => 'Излез';
 
   @override
-  String get fileLabel => 'File';
+  String get fileLabel => 'Датотека';
 
   @override
-  String get fillLabel => 'Fill';
+  String get fillLabel => 'Пополни';
 
   @override
-  String get findLabel => 'Find';
+  String get findLabel => 'Најди';
 
   @override
-  String get firstLabel => 'First';
+  String get firstLabel => 'Прво';
 
   @override
-  String get fontLabel => 'Font';
+  String get fontLabel => 'Фонт';
 
   @override
-  String get forwardLabel => 'Forward';
+  String get forwardLabel => 'Напред';
 
   @override
-  String get fullscreenLabel => 'Fullscreen';
+  String get fullscreenLabel => 'Цел екран';
 
   @override
-  String get goBackLabel => 'Go Back';
+  String get goBackLabel => 'Назад';
 
   @override
-  String get helpLabel => 'Help';
+  String get helpLabel => 'Помош';
 
   @override
-  String get homeLabel => 'Home';
+  String get homeLabel => 'Почетна';
 
   @override
-  String get importLabel => 'Import';
+  String get importLabel => 'Увези';
 
   @override
-  String get increaseLabel => 'Increase';
+  String get increaseLabel => 'Зголеми';
 
   @override
-  String get indexLabel => 'Index';
+  String get indexLabel => 'Индекс';
 
   @override
-  String get informationLabel => 'Information';
+  String get informationLabel => 'Информации';
 
   @override
-  String get insertLabel => 'Insert';
+  String get insertLabel => 'Вметни';
 
   @override
-  String get italicLabel => 'Italic';
+  String get italicLabel => 'Курзив';
 
   @override
-  String get landscapeLabel => 'Landscape';
+  String get landscapeLabel => 'Хоризонтално';
 
   @override
-  String get lastLabel => 'Last';
+  String get lastLabel => 'Последно';
 
   @override
-  String get leaveLabel => 'Leave';
+  String get leaveLabel => 'Напушти';
 
   @override
-  String get leftLabel => 'Left';
+  String get leftLabel => 'Лево';
 
   @override
-  String get mediaLabel => 'Media';
+  String get mediaLabel => 'Медиуми';
 
   @override
-  String get networkLabel => 'Network';
+  String get networkLabel => 'Мрежа';
 
   @override
-  String get newLabel => 'New';
+  String get newLabel => 'Ново';
 
   @override
-  String get nextLabel => 'Next';
+  String get nextLabel => 'Следно';
 
   @override
-  String get noLabel => 'No';
+  String get noLabel => 'Не';
 
   @override
-  String get noneLabel => 'None';
+  String get noneLabel => 'Ништо';
 
   @override
-  String get normalLabel => 'Normal';
+  String get normalLabel => 'Нормално';
 
   @override
-  String get okLabel => 'OK';
+  String get okLabel => 'Во ред';
 
   @override
-  String get openLabel => 'Open';
+  String get openLabel => 'Отвори';
 
   @override
-  String get pasteLabel => 'Paste';
+  String get pasteLabel => 'Залепи';
 
   @override
-  String get pauseLabel => 'Pause';
+  String get pauseLabel => 'Пауза';
 
   @override
-  String get playLabel => 'Play';
+  String get playLabel => 'Пушти';
 
   @override
-  String get portraitLabel => 'Portrait';
+  String get portraitLabel => 'Вертикално';
 
   @override
-  String get preferencesLabel => 'Preferences';
+  String get preferencesLabel => 'Поставки';
 
   @override
-  String get previousLabel => 'Previous';
+  String get previousLabel => 'Претходно';
 
   @override
-  String get printLabel => 'Print';
+  String get printLabel => 'Печати';
 
   @override
-  String get printPreviewLabel => 'Print Preview';
+  String get printPreviewLabel => 'Преглед пред печатење';
 
   @override
-  String get propertiesLabel => 'Properties';
+  String get propertiesLabel => 'Својства';
 
   @override
-  String get questionLabel => 'Question';
+  String get questionLabel => 'Прашање';
 
   @override
-  String get quitLabel => 'Quit';
+  String get quitLabel => 'Излези';
 
   @override
-  String get recordLabel => 'Record';
+  String get recordLabel => 'Снимај';
 
   @override
-  String get redoLabel => 'Redo';
+  String get redoLabel => 'Повтори';
 
   @override
-  String get refreshLabel => 'Refresh';
+  String get refreshLabel => 'Освежи';
 
   @override
-  String get removeLabel => 'Remove';
+  String get removeLabel => 'Отстрани';
 
   @override
-  String get renameLabel => 'Rename';
+  String get renameLabel => 'Преименувај';
 
   @override
-  String get resetLabel => 'Reset';
+  String get resetLabel => 'Ресетирај';
 
   @override
-  String get restartLabel => 'Restart';
+  String get restartLabel => 'Рестартирај';
 
   @override
-  String get restoreLabel => 'Restore';
+  String get restoreLabel => 'Врати';
 
   @override
-  String get retryLabel => 'Retry';
+  String get retryLabel => 'Обиди се повторно';
 
   @override
-  String get revertLabel => 'Revert';
+  String get revertLabel => 'Врати претходно';
 
   @override
-  String get rewindLabel => 'Rewind';
+  String get rewindLabel => 'Премотај назад';
 
   @override
-  String get rightLabel => 'Right';
+  String get rightLabel => 'Десно';
 
   @override
-  String get saveAsLabel => 'Save As';
+  String get saveAsLabel => 'Зачувај како';
 
   @override
-  String get saveLabel => 'Save';
+  String get saveLabel => 'Зачувај';
 
   @override
-  String get searchLabel => 'Search';
+  String get searchLabel => 'Барај';
 
   @override
-  String get selectAllLabel => 'Select All';
+  String get selectAllLabel => 'Избери сè';
 
   @override
-  String get selectLabel => 'Select';
+  String get selectLabel => 'Избери';
 
   @override
-  String get sendLabel => 'Send';
+  String get sendLabel => 'Испрати';
 
   @override
-  String get skipLabel => 'Skip';
+  String get skipLabel => 'Прескокни';
 
   @override
-  String get sortLabel => 'Sort';
+  String get sortLabel => 'Подреди';
 
   @override
-  String get stopLabel => 'Stop';
+  String get stopLabel => 'Запри';
 
   @override
-  String get strikeThroughLabel => 'Strike Through';
+  String get strikeThroughLabel => 'Прецртано';
 
   @override
-  String get submitLabel => 'Submit';
+  String get submitLabel => 'Поднеси';
 
   @override
-  String get topLabel => 'Top';
+  String get topLabel => 'Горе';
 
   @override
-  String get undoLabel => 'Undo';
+  String get undoLabel => 'Врати';
 
   @override
-  String get updateLabel => 'Update';
+  String get updateLabel => 'Ажурирај';
 
   @override
-  String get upLabel => 'Up';
+  String get upLabel => 'Нагоре';
 
   @override
-  String get viewLabel => 'View';
+  String get viewLabel => 'Приказ';
 
   @override
-  String get warningLabel => 'Warning';
+  String get warningLabel => 'Предупредување';
 
   @override
-  String get windowLabel => 'Window';
+  String get windowLabel => 'Прозорец';
 
   @override
-  String get yesLabel => 'Yes';
+  String get yesLabel => 'Да';
 
   @override
-  String get zoomInLabel => 'Zoom In';
+  String get zoomInLabel => 'Зумирај';
 
   @override
-  String get zoomOutLabel => 'Zoom Out';
+  String get zoomOutLabel => 'Одзумирај';
 
   @override
   String get byte => 'B';

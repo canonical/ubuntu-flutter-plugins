@@ -271,7 +271,7 @@ class UbuntuLocalizationsEo extends UbuntuLocalizations {
   String get renameLabel => 'Ŝanĝi nomon';
 
   @override
-  String get resetLabel => 'Apriorigi';
+  String get resetLabel => 'Defaŭltigi';
 
   @override
   String get restartLabel => 'Restartigi';
