@@ -116,6 +116,8 @@ void main() {
     expect(labelsByLanguage['bo'], ['ཕྱིར་འཐེན།', 'ཕྱིར་འཐེན།']);
     expect(labelsByLanguage['ga'], ['Cealaigh', 'Cealaigh']);
     expect(labelsByLanguage['ug'], ['بىكار قىلىش', 'بىكار قىلىش']);
-    expect(labelsByLanguage['eo'], ['Avbryt', 'Avbryt']);
+    expect(labelsByLanguage['eo'], ['Cancel', 'Cancel']);
+    expect(labelsByLanguage['nn'], ['Avbryt', 'Avbryt']);
+    expect(labelsByLanguage['oc'], ['Cancel·la', 'Cancel·la']);
   });
 }
