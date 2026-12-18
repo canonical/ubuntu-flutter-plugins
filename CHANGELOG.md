@@ -3,6 +3,53 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## 2026-12-18
+
+### Changes
+
+---
+
+Packages with breaking changes:
+
+ - There are no breaking changes in this release.
+
+Packages with other changes:
+
+ - [`platform_linux` - `v0.1.4+1`](#platform_linux---v0141)
+ - [`ubuntu_localizations` - `v0.6.0+1`](#ubuntu_localizations---v0601)
+ - [`ubuntu_test` - `v0.3.0+1`](#ubuntu_test---v0301)
+ - [`ubuntu_flavor` - `v0.5.0+4`](#ubuntu_flavor---v0504)
+ - [`ubuntu_widgets` - `v0.9.0+1`](#ubuntu_widgets---v0901)
+
+Packages with dependency updates only:
+
+> Packages listed below depend on other packages in this workspace that have had changes. Their versions have been incremented to bump the minimum dependency versions of the packages they depend upon in this project.
+
+ - `ubuntu_flavor` - `v0.5.0+4`
+ - `ubuntu_widgets` - `v0.9.0+1`
+
+---
+
+#### `platform_linux` - `v0.1.4+1`
+
+ - **FIX**: loosen mockito version constraint.
+ - **FIX**(ubuntu_localizations): preserve supported native translations (#552).
+
+#### `ubuntu_localizations` - `v0.6.0+1`
+
+ - **FIX**(ubuntu_localizations): preserve supported native translations (#552).
+ - **FIX**(l10n): translated using Weblate (Macedonian).
+ - **FIX**(l10n): translated using Weblate (Spanish).
+ - **FIX**(l10n): translated using Weblate (Esperanto).
+ - **FIX**(ubuntu_localizations): remove redundant test import.
+ - **FIX**(ubuntu_localizations): use Sweden country code for Swedish.
+
+#### `ubuntu_test` - `v0.3.0+1`
+
+ - **FIX**: loosen mockito version constraint.
+ - **FIX**(ubuntu_localizations): preserve supported native translations (#552).
+
+
 ## 2026-11-25
 
 ### Changes

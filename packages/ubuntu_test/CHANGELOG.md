@@ -1,3 +1,8 @@
+## 0.3.0+1
+
+ - **FIX**: loosen mockito version constraint.
+ - **FIX**(ubuntu_localizations): preserve supported native translations (#552).
+
 ## 0.3.0
 
 > Note: This release has breaking changes.
