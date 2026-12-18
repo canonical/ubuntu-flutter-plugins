@@ -1,3 +1,12 @@
+## 0.6.0+1
+
+ - **FIX**(ubuntu_localizations): preserve supported native translations (#552).
+ - **FIX**(l10n): translated using Weblate (Macedonian).
+ - **FIX**(l10n): translated using Weblate (Spanish).
+ - **FIX**(l10n): translated using Weblate (Esperanto).
+ - **FIX**(ubuntu_localizations): remove redundant test import.
+ - **FIX**(ubuntu_localizations): use Sweden country code for Swedish.
+
 ## 0.6.0
 
 > Note: This release has breaking changes.
