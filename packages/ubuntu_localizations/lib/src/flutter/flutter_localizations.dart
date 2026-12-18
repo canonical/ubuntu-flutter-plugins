@@ -1,5 +1,4 @@
 import 'package:cupertino_ui/cupertino_ui.dart';
-import 'package:flutter/foundation.dart';
 import 'package:intl/date_symbol_data_custom.dart' as intl;
 import 'package:intl/date_symbol_data_local.dart' as intl;
 import 'package:intl/date_symbols.dart';
@@ -83,48 +82,60 @@ abstract class FlutterLocalizationsDelegate<T>
       patterns: dateTimePatterns ?? _inheritDateTimePatterns(localeName),
       symbols: dateTimeSymbols ?? _inheritDateTimeSymbols(localeName),
     );
+    final numberLocaleName = NumberFormat.localeExists(localeName)
+        ? localeName
+        : baseLocaleName ?? 'en_US';
 
     switch (this) {
       case LocalizationsDelegate<MaterialLocalizations> _:
-        return SynchronousFuture<T>(
-          MaterialLocalizationNb(
-            localeName: localeName,
-            fullYearFormat: DateFormat.y(localeName),
-            compactDateFormat: DateFormat.yMd(localeName),
-            shortDateFormat: DateFormat.yMMMd(localeName),
-            mediumDateFormat: DateFormat.MMMEd(localeName),
-            longDateFormat: DateFormat.yMMMMEEEEd(localeName),
-            yearMonthFormat: DateFormat.yMMMM(localeName),
-            shortMonthDayFormat: DateFormat.MMMd(localeName),
-            decimalFormat: NumberFormat.decimalPattern(
-              baseLocaleName ?? 'en_US',
-            ),
-            twoDigitZeroPaddedFormat: NumberFormat(
-              '00',
-              baseLocaleName ?? 'en_US',
-            ),
-          ) as T,
-        );
+        return getMaterialTranslation(
+          _resolveTranslationLocale(
+            locale,
+            GlobalMaterialLocalizations.delegate.isSupported,
+          ),
+          DateFormat.y(localeName),
+          DateFormat.yMd(localeName),
+          DateFormat.yMMMd(localeName),
+          DateFormat.MMMEd(localeName),
+          DateFormat.yMMMMEEEEd(localeName),
+          DateFormat.yMMMM(localeName),
+          DateFormat.MMMd(localeName),
+          NumberFormat.decimalPattern(numberLocaleName),
+          NumberFormat('00', numberLocaleName),
+        ) as T;
       case LocalizationsDelegate<CupertinoLocalizations> _:
-        return SynchronousFuture(
-          CupertinoLocalizationNb(
-            localeName: localeName,
-            fullYearFormat: DateFormat.y(localeName),
-            dayFormat: DateFormat.d(localeName),
-            mediumDateFormat: DateFormat.MMMEd(localeName),
-            singleDigitHourFormat: DateFormat('HH', localeName),
-            singleDigitMinuteFormat: DateFormat.m(localeName),
-            doubleDigitMinuteFormat: DateFormat('mm', localeName),
-            singleDigitSecondFormat: DateFormat.s(localeName),
-            decimalFormat: NumberFormat.decimalPattern(
-              baseLocaleName ?? 'en_US',
-            ),
-            weekdayFormat: DateFormat.EEEE(localeName),
-          ) as T,
-        );
+        return getCupertinoTranslation(
+          _resolveTranslationLocale(
+            locale,
+            GlobalCupertinoLocalizations.delegate.isSupported,
+          ),
+          DateFormat.y(localeName),
+          DateFormat.d(localeName),
+          DateFormat.EEEE(localeName),
+          DateFormat.MMMEd(localeName),
+          DateFormat('HH', localeName),
+          DateFormat.m(localeName),
+          DateFormat('mm', localeName),
+          DateFormat.s(localeName),
+          NumberFormat.decimalPattern(numberLocaleName),
+        ) as T;
       default:
         throw UnsupportedError(T.runtimeType.toString());
     }
+  }
+
+  // Prefer native translations, then the base locale's, and finally English.
+  Locale _resolveTranslationLocale(
+    Locale locale,
+    bool Function(Locale) isSupported,
+  ) {
+    if (isSupported(locale)) return locale;
+    final baseLocaleName = this.baseLocaleName;
+    if (baseLocaleName != null) {
+      final baseLocale = Locale(baseLocaleName);
+      if (isSupported(baseLocale)) return baseLocale;
+    }
+    return const Locale('en');
   }
 
   DateSymbols _inheritDateTimeSymbols(String localeName) {

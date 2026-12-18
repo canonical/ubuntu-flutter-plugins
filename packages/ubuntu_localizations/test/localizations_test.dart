@@ -80,4 +80,44 @@ void main() {
       );
     }
   });
+
+  testWidgets('Ubuntu-first delegates preserve native translations', (
+    tester,
+  ) async {
+    final labelsByLanguage = <String, List<String>>{};
+    for (final locale in UbuntuLocalizations.supportedLocales) {
+      await tester.pumpWidget(
+        MaterialApp(
+          locale: locale,
+          supportedLocales: UbuntuLocalizations.supportedLocales,
+          localizationsDelegates: const [
+            ...GlobalUbuntuLocalizations.delegates,
+            ...GlobalMaterialLocalizations.delegates,
+          ],
+          home: Builder(
+            builder: (context) => Text(
+              '${MaterialLocalizations.of(context).cancelButtonLabel}|'
+              '${cupertino.CupertinoLocalizations.of(context).cancelButtonLabel}|'
+              '${UbuntuLocalizations.of(context).backAction}',
+              key: const Key('labels'),
+            ),
+          ),
+        ),
+      );
+      await tester.pumpAndSettle();
+      expect(tester.takeException(), isNull, reason: 'locale: $locale');
+      final labels = tester.widget<Text>(find.byKey(const Key('labels'))).data!;
+      labelsByLanguage[locale.languageCode] = labels
+          .split('|')
+          .take(2)
+          .toList();
+    }
+    expect(labelsByLanguage['cy'], ['Canslo', 'Canslo']);
+    expect(labelsByLanguage['bo'], ['ཕྱིར་འཐེན།', 'ཕྱིར་འཐེན།']);
+    expect(labelsByLanguage['ga'], ['Cealaigh', 'Cealaigh']);
+    expect(labelsByLanguage['ug'], ['بىكار قىلىش', 'بىكار قىلىش']);
+    expect(labelsByLanguage['eo'], ['Cancel', 'Cancel']);
+    expect(labelsByLanguage['nn'], ['Avbryt', 'Avbryt']);
+    expect(labelsByLanguage['oc'], ['Cancel·la', 'Cancel·la']);
+  });
 }
